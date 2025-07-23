@@ -8,6 +8,9 @@ import '../controllers/user_data_controller.dart';
 // ############################################
 // Widget para el mapa
 // ############################################
+// Se cambió el mapa de google maps a open street maps para evitar
+// problemas con la API de google maps y costos de uso
+// ############################################
 
 // instancia de los controladores
 final userDataController = Get.find<UserDataController>();
